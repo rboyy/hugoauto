@@ -1,8 +1,9 @@
 baseURL: "https://rboyy.github.io/"
 title: RBoy Blog
-copyright: ©2026 [Rboy Blog](https://rboyy.github.io/)
+copyright: ©2026 RBoy Blog
 languageCode: zh-cn
 enableRobotsTXT: true
+relativeURLs: true
 pagination:
   pagerSize: 10
 theme: hugo-paper
