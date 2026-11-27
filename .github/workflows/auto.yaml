@@ -9,6 +9,8 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      CF_DEPLOY: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && 'true' || 'false' }}
     steps:
         - name: Checkout
           uses: actions/checkout@v4
@@ -34,3 +36,11 @@ jobs:
               PUBLISH_DIR: ./public
               commit_message: auto deploy
               keep_files: false  #同步删除
+
+        - name: Deploy to Cloudflare Pages (optional, needs secrets)
+          if: ${{ env.CF_DEPLOY == 'true' }}
+          uses: cloudflare/wrangler-action@v3
+          with:
+              apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+              accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+              command: pages deploy ./public --project-name=rboyyblog
