@@ -45,7 +45,7 @@ jobs:
           with:
               apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
               accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-              command: pages project create rboyyblog --production-branch=main
+              command: pages project create rboy --production-branch=main
 
         - name: Deploy to Cloudflare Pages (optional, needs secrets)
           if: ${{ env.CF_DEPLOY == 'true' }}
@@ -53,4 +53,4 @@ jobs:
           with:
               apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
               accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-              command: pages deploy ./public --project-name=rboyyblog --commit-dirty=true
+              command: pages deploy ./public --project-name=rboy --commit-dirty=true
