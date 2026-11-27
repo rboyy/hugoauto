@@ -1,6 +1,6 @@
 public
 resources
-.hugo_build.lock
+hugo_build.lock
 # 屏蔽 obsidian模板目录
 archetypes
 # Obsidian 插件源码（含第三方凭据）
