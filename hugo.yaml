@@ -9,6 +9,7 @@ theme: hugo-paper
 
 params:
   description: "瑞Boy的个人Blog"
+  twitter: "RBoyblog"
   github: "rboyy"
   rss: true
   giscus:
@@ -22,12 +23,12 @@ params:
 
 menu:
   main:
-    - name: "📝 博客"
+    - name: "Blog"
       url: "/posts/"
       weight: 10
-    - name: "🏷️ 标签"
+    - name: "Tags"
       url: "/tags/"
       weight: 20
-    - name: "👤 关于"
+    - name: "About"
       url: "/about/"
       weight: 30
