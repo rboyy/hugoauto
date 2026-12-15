@@ -30,6 +30,7 @@ params:
   author:
     name: RBoy
     bio: "去码头整点薯条🍟"
+    avatar: "avatar.jpg"
   footer:
     since: 2024
     poweredBy: false
