@@ -35,7 +35,7 @@ share: true
 
 ## 2.目前正在运行的一些服务
 
-![微信截图_20240317234222](https://jsd.cdn.zzko.cn/gh/rboyy/picx-images-hosting@master/%E5%BE%AE%E4%BF%A1%E6%88%AA%E5%9B%BE_20240317234222.77db90sv47.jpg align="left")
+![微信截图_20240317234222](https://cdn.jsdelivr.net/gh/rboyy/picx-images-hosting@master/微信截图_20240317234222.77db90sv47.jpg)
 
 ## 3.系统负载 与 内存占用
 
@@ -45,29 +45,29 @@ share: true
 
 16G的内存占用80%主要还是开了两个windows虚拟机4G\*2 一个openwet 2G，群晖这虚拟机好像不支持动态内存，设置多少就直接划分走了，不过够用，对于这颗u压力也是到位了。
 
-![微信截图_20240317234754](https://jsd.cdn.zzko.cn/gh/rboyy/picx-images-hosting@master/%E5%BE%AE%E4%BF%A1%E6%88%AA%E5%9B%BE_20240317234754.4ckn38hdo9.jpg align="left")
+![微信截图_20240317234754](https://cdn.jsdelivr.net/gh/rboyy/picx-images-hosting@master/微信截图_20240317234754.4ckn38hdo9.jpg)
 
 ## 04.功耗
 
 **空载+一个西数500G ssd 仅仅10多瓦，这就是品牌机的调度吗，功耗低的不敢置信。**
 
-![IMG20240301201738](https://jsd.cdn.zzko.cn/gh/rboyy/picx-images-hosting@master/IMG20240301201738.jpg_compressed.es9mkgdbw.jpg align="left")
+![IMG20240301201738](https://cdn.jsdelivr.net/gh/rboyy/picx-images-hosting@master/IMG20240301201738.jpg_compressed.es9mkgdbw.jpg)
 
 **日常功耗 开了以上那些服务 日常30瓦 峰值40-50瓦的样子，所以每天就大概三四毛钱的样子，简直超值！**
 
 ## 05.拍了一些图片
 
-![wx_camera_1709301574540](https://jsd.cdn.zzko.cn/gh/rboyy/picx-images-hosting@master/wx_camera_1709301574540.1lbkv6eb4q.jpg align="left")
+![wx_camera_1709301574540](https://cdn.jsdelivr.net/gh/rboyy/picx-images-hosting@master/wx_camera_1709301574540.1lbkv6eb4q.jpg)
 
-![IMG20240301202114](https://jsd.cdn.zzko.cn/gh/rboyy/picx-images-hosting@master/IMG20240301202114.92pw1nskio.jpg align="left")
+![IMG20240301202114](https://cdn.jsdelivr.net/gh/rboyy/picx-images-hosting@master/IMG20240301202114.92pw1nskio.jpg)
 
-![IMG20240302020542](https://jsd.cdn.zzko.cn/gh/rboyy/picx-images-hosting@master/IMG20240302020542.67x7vvddql.jpg align="left")
+![IMG20240302020542](https://cdn.jsdelivr.net/gh/rboyy/picx-images-hosting@master/IMG20240302020542.67x7vvddql.jpg)
 
-![微信截图_20240318000429](https://jsd.cdn.zzko.cn/gh/rboyy/picx-images-hosting@master/%E5%BE%AE%E4%BF%A1%E6%88%AA%E5%9B%BE_20240318000429.ltvpjq2j.jpg align="left")
+![微信截图_20240318000429](https://cdn.jsdelivr.net/gh/rboyy/picx-images-hosting@master/微信截图_20240318000429.ltvpjq2j.jpg)
 
-![IMG20240306160157](https://jsd.cdn.zzko.cn/gh/rboyy/picx-images-hosting@master/IMG20240306160157.3razgy8f6w.jpg align="left")
+![IMG20240306160157](https://cdn.jsdelivr.net/gh/rboyy/picx-images-hosting@master/IMG20240306160157.3razgy8f6w.jpg)
 
-![IMG20240306161838](https://jsd.cdn.zzko.cn/gh/rboyy/picx-images-hosting@master/IMG20240306161838.17554b8gkd.jpg align="left")
+![IMG20240306161838](https://cdn.jsdelivr.net/gh/rboyy/picx-images-hosting@master/IMG20240306161838.17554b8gkd.jpg)
 
 Ps:惠普这硬盘螺丝真的挺贵的，多买便宜，少买的话只能淘宝5块钱包邮4个3.5寸硬盘螺丝 且与2.5寸不通用，由于我2.5寸硬盘较多 我直接用纳米胶粘在机箱内部了。
 
