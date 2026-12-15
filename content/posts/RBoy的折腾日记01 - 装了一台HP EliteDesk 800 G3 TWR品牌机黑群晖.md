@@ -1,5 +1,5 @@
 ---
-title: RBoy的折腾日记00 - 装了一台hp品牌机黑群晖
+title: RBoy的折腾日记01 - 装了一台hp品牌机黑群晖
 date: 2024-03-18
 slug:
 tags:
