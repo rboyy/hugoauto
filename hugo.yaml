@@ -29,11 +29,12 @@ params:
   description: "瑞Boy的个人Blog"
   author:
     name: RBoy
+    bio: "去码头整点薯条🍟"
   footer:
     since: 2024
     poweredBy: false
   home:
-    intro: false
+    intro: true
   search:
     page: "/search"
   rss:
