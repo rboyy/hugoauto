@@ -1,18 +1,57 @@
 baseURL: "https://rboyy.github.io/"
 title: RBoy Blog
 copyright: ©2026 RBoy Blog
+defaultContentLanguage: zh-cn
 locale: zh-cn
+hasCJKLanguage: true
 enableRobotsTXT: true
+enableEmoji: true
 relativeURLs: true
 pagination:
   pagerSize: 10
-theme: hugo-paper
+taxonomies:
+  tag: tags
+theme: hugo-theme-icy
+
+markup:
+  goldmark:
+    parser:
+      wrapStandAloneImageWithinParagraph: false
+      attribute:
+        block: true
+    renderer:
+      unsafe: true
+  tableOfContents:
+    startLevel: 2
+    endLevel: 3
 
 params:
   description: "瑞Boy的个人Blog"
-  twitter: "RBoyblog"
-  github: "rboyy"
-  rss: true
+  author:
+    name: RBoy
+  footer:
+    since: 2024
+    poweredBy: false
+  home:
+    intro: false
+  search:
+    page: "/search"
+  rss:
+    fullText: true
+  verification:
+    google: "cd5tA1SdHk5gPm68oyKtFrAIc7JTQOAnOJeJGChWZCY"
+  social:
+    - name: x
+      title: X
+      url: "https://x.com/RBoyblog"
+    - name: github
+      title: GitHub
+      url: "https://github.com/rboyy"
+    - name: rss
+      title: RSS
+      url: "/index.xml"
+  comments:
+    provider: giscus
   giscus:
     repo: "rboyy/giscus-"
     repoId: "R_kgDOSr_Htg"
@@ -22,14 +61,14 @@ params:
     theme: "preferred_color_scheme"
     lang: "zh-CN"
 
-menu:
+menus:
   main:
-    - name: "Blog"
-      url: "/posts/"
+    - name: Blog
+      pageRef: /posts
       weight: 10
-    - name: "Tags"
-      url: "/tags/"
+    - name: Tags
+      pageRef: /tags
       weight: 20
-    - name: "About"
-      url: "/about/"
+    - name: About
+      pageRef: /about
       weight: 30

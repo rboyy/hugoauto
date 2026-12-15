@@ -1,2 +1,0 @@
-{{- $u := .Destination -}}
-<img src="{{ $u | safeURL }}" alt="{{ .PlainText }}" loading="lazy" decoding="async"{{ with .Title }} title="{{ . }}"{{ end }}>
