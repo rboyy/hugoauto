@@ -3,7 +3,7 @@ title: 如何保存adb授权
 date: 2024-02-15
 slug:
 tags:
-  - Andorid
+  - Android
   - ADB
 categories:
   - 分类
