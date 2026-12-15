@@ -22,10 +22,10 @@ share: true
 REM应该是注释，可以ping两个设备，我就ping一个吧，第二个不动（默认注释掉了）
 
 操作步骤看这三张图片，最后把执行程序选到修改好的脚本上就行了
-![](https://cdn.jsdelivr.net/gh/rboyy/RBoy-blog-images@main/Assets/Image/content/posts/非智能UPS_Windows自动关机脚本/0.1-2.jpg)
-![](https://cdn.jsdelivr.net/gh/rboyy/RBoy-blog-images@main/Assets/Image/content/posts/非智能UPS_Windows自动关机脚本/root-2.jpg)
+![](https://testingcf.jsdelivr.net/gh/rboyy/RBoy-blog-images@main/Assets/Image/content/posts/非智能UPS_Windows自动关机脚本/0.1-2.jpg)
+![](https://testingcf.jsdelivr.net/gh/rboyy/RBoy-blog-images@main/Assets/Image/content/posts/非智能UPS_Windows自动关机脚本/root-2.jpg)
 
-![](https://cdn.jsdelivr.net/gh/rboyy/RBoy-blog-images@main/Assets/Image/content/posts/非智能UPS_Windows自动关机脚本/0.1-1.jpg)
+![](https://testingcf.jsdelivr.net/gh/rboyy/RBoy-blog-images@main/Assets/Image/content/posts/非智能UPS_Windows自动关机脚本/0.1-1.jpg)
 
 
 ## 参考文献
