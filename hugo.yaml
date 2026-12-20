@@ -68,6 +68,9 @@ menus:
     - name: Blog
       pageRef: /posts
       weight: 10
+    - name: 日常
+      url: "https://rboyy.github.io/moments/"
+      weight: 15
     - name: Tags
       pageRef: /tags
       weight: 20
